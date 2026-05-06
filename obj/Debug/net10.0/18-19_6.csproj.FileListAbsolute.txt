@@ -1,0 +1,14 @@
+/home/polina/VScode/C#/18-19_6/bin/Debug/net10.0/18-19_6
+/home/polina/VScode/C#/18-19_6/bin/Debug/net10.0/18-19_6.deps.json
+/home/polina/VScode/C#/18-19_6/bin/Debug/net10.0/18-19_6.runtimeconfig.json
+/home/polina/VScode/C#/18-19_6/bin/Debug/net10.0/18-19_6.dll
+/home/polina/VScode/C#/18-19_6/bin/Debug/net10.0/18-19_6.pdb
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.GeneratedMSBuildEditorConfig.editorconfig
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.AssemblyInfoInputs.cache
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.AssemblyInfo.cs
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.csproj.CoreCompileInputs.cache
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.dll
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/refint/18-19_6.dll
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.pdb
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/18-19_6.genruntimeconfig.cache
+/home/polina/VScode/C#/18-19_6/obj/Debug/net10.0/ref/18-19_6.dll

@@ -1,0 +1,342 @@
+[
+  {
+    "$type": "product",
+    "ManufactureDate": "2025-03-26T00:00:00",
+    "ShelfLifeDays": 10,
+    "ExpirationDate": "2025-04-05T00:00:00",
+    "Name": "Молоко 3.2%",
+    "Price": 95.5
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-03-31T00:00:00",
+    "ShelfLifeDays": 14,
+    "ExpirationDate": "2026-04-14T00:00:00",
+    "Name": "Кефир",
+    "Price": 75.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-25T00:00:00",
+    "ShelfLifeDays": 30,
+    "ExpirationDate": "2026-05-25T00:00:00",
+    "Name": "Йогурт клубничный",
+    "Price": 60.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-20T00:00:00",
+    "ShelfLifeDays": 60,
+    "ExpirationDate": "2026-06-19T00:00:00",
+    "Name": "Масло сливочное",
+    "Price": 180.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-03-11T00:00:00",
+    "ShelfLifeDays": 20,
+    "ExpirationDate": "2026-03-31T00:00:00",
+    "Name": "Сметана 20%",
+    "Price": 89.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-27T00:00:00",
+    "ShelfLifeDays": 14,
+    "ExpirationDate": "2026-05-11T00:00:00",
+    "Name": "Творог 5%",
+    "Price": 120.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-10T00:00:00",
+    "ShelfLifeDays": 90,
+    "ExpirationDate": "2026-07-09T00:00:00",
+    "Name": "Сыр Голландский",
+    "Price": 350.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-28T00:00:00",
+    "ShelfLifeDays": 5,
+    "ExpirationDate": "2026-05-03T00:00:00",
+    "Name": "Хлеб белый",
+    "Price": 45.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-22T00:00:00",
+    "ShelfLifeDays": 5,
+    "ExpirationDate": "2026-04-27T00:00:00",
+    "Name": "Хлеб чёрный",
+    "Price": 50.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-15T00:00:00",
+    "ShelfLifeDays": 10,
+    "ExpirationDate": "2026-04-25T00:00:00",
+    "Name": "Колбаса варёная",
+    "Price": 310.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-29T00:00:00",
+    "ShelfLifeDays": 7,
+    "ExpirationDate": "2026-05-06T00:00:00",
+    "Name": "Куриное филе",
+    "Price": 250.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-04-20T00:00:00",
+    "ShelfLifeDays": 25,
+    "ExpirationDate": "2026-05-15T00:00:00",
+    "Name": "Яйца С1 (10шт)",
+    "Price": 130.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2026-03-01T00:00:00",
+    "ShelfLifeDays": 180,
+    "ExpirationDate": "2026-08-28T00:00:00",
+    "Name": "Апельсиновый сок",
+    "Price": 115.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2025-10-12T00:00:00",
+    "ShelfLifeDays": 365,
+    "ExpirationDate": "2026-10-12T00:00:00",
+    "Name": "Газированная вода",
+    "Price": 55.0
+  },
+  {
+    "$type": "product",
+    "ManufactureDate": "2025-03-26T00:00:00",
+    "ShelfLifeDays": 180,
+    "ExpirationDate": "2025-09-22T00:00:00",
+    "Name": "Майонез Провансаль",
+    "Price": 95.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 100,
+    "ManufactureDate": "2025-10-12T00:00:00",
+    "ShelfLifeDays": 180,
+    "ExpirationDate": "2026-04-10T00:00:00",
+    "TotalPrice": 4500.0,
+    "Name": "Печенье упаковка",
+    "Price": 45.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 50,
+    "ManufactureDate": "2026-04-20T00:00:00",
+    "ShelfLifeDays": 365,
+    "ExpirationDate": "2027-04-20T00:00:00",
+    "TotalPrice": 4250.0,
+    "Name": "Конфеты Мишка",
+    "Price": 85.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 200,
+    "ManufactureDate": "2026-01-20T00:00:00",
+    "ShelfLifeDays": 60,
+    "ExpirationDate": "2026-03-21T00:00:00",
+    "TotalPrice": 12000.0,
+    "Name": "Шоколадные батончики",
+    "Price": 60.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 300,
+    "ManufactureDate": "2026-04-25T00:00:00",
+    "ShelfLifeDays": 90,
+    "ExpirationDate": "2026-07-24T00:00:00",
+    "TotalPrice": 10500.0,
+    "Name": "Сухарики ржаные",
+    "Price": 35.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 500,
+    "ManufactureDate": "2026-04-10T00:00:00",
+    "ShelfLifeDays": 730,
+    "ExpirationDate": "2028-04-09T00:00:00",
+    "TotalPrice": 40000.0,
+    "Name": "Овсяные хлопья",
+    "Price": 80.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 400,
+    "ManufactureDate": "2026-03-31T00:00:00",
+    "ShelfLifeDays": 365,
+    "ExpirationDate": "2027-03-31T00:00:00",
+    "TotalPrice": 22000.0,
+    "Name": "Макароны спирали",
+    "Price": 55.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 250,
+    "ManufactureDate": "2024-05-30T00:00:00",
+    "ShelfLifeDays": 365,
+    "ExpirationDate": "2025-05-30T00:00:00",
+    "TotalPrice": 22500.0,
+    "Name": "Рис длиннозёрный",
+    "Price": 90.0
+  },
+  {
+    "$type": "batch",
+    "Quantity": 150,
+    "ManufactureDate": "2026-04-20T00:00:00",
+    "ShelfLifeDays": 540,
+    "ExpirationDate": "2027-10-12T00:00:00",
+    "TotalPrice": 16500.0,
+    "Name": "Гречка ядрица",
+    "Price": 110.0
+  },
+  {
+    "$type": "kit",
+    "Products": [
+      {
+        "ManufactureDate": "2026-04-20T00:00:00",
+        "ShelfLifeDays": 180,
+        "ExpirationDate": "2026-10-17T00:00:00",
+        "Name": "Шоколад молочный",
+        "Price": 120
+      },
+      {
+        "ManufactureDate": "2026-04-25T00:00:00",
+        "ShelfLifeDays": 90,
+        "ExpirationDate": "2026-07-24T00:00:00",
+        "Name": "Мармелад",
+        "Price": 85
+      },
+      {
+        "ManufactureDate": "2026-04-27T00:00:00",
+        "ShelfLifeDays": 60,
+        "ExpirationDate": "2026-06-26T00:00:00",
+        "Name": "Зефир",
+        "Price": 95
+      }
+    ],
+    "Name": "Подарочный набор «Сладкоежка»",
+    "Price": 500.0
+  },
+  {
+    "$type": "kit",
+    "Products": [
+      {
+        "ManufactureDate": "2026-04-10T00:00:00",
+        "ShelfLifeDays": 180,
+        "ExpirationDate": "2026-10-07T00:00:00",
+        "Name": "Мюсли",
+        "Price": 140
+      },
+      {
+        "ManufactureDate": "2026-01-20T00:00:00",
+        "ShelfLifeDays": 365,
+        "ExpirationDate": "2027-01-20T00:00:00",
+        "Name": "Варенье клубничное",
+        "Price": 110
+      },
+      {
+        "ManufactureDate": "2026-04-25T00:00:00",
+        "ShelfLifeDays": 270,
+        "ExpirationDate": "2027-01-20T00:00:00",
+        "Name": "Масло арахисовое",
+        "Price": 200
+      }
+    ],
+    "Name": "Набор для завтрака",
+    "Price": 350.0
+  },
+  {
+    "$type": "kit",
+    "Products": [
+      {
+        "ManufactureDate": "2025-03-26T00:00:00",
+        "ShelfLifeDays": 180,
+        "ExpirationDate": "2025-09-22T00:00:00",
+        "Name": "Кукурузные хлопья",
+        "Price": 75
+      },
+      {
+        "ManufactureDate": "2026-04-20T00:00:00",
+        "ShelfLifeDays": 730,
+        "ExpirationDate": "2028-04-19T00:00:00",
+        "Name": "Мёд натуральный",
+        "Price": 300
+      }
+    ],
+    "Name": "Набор «Просрочка»",
+    "Price": 200.0
+  },
+  {
+    "$type": "kit",
+    "Products": [
+      {
+        "ManufactureDate": "2026-04-15T00:00:00",
+        "ShelfLifeDays": 730,
+        "ExpirationDate": "2028-04-14T00:00:00",
+        "Name": "Чай зелёный",
+        "Price": 200
+      },
+      {
+        "ManufactureDate": "2026-03-31T00:00:00",
+        "ShelfLifeDays": 540,
+        "ExpirationDate": "2027-09-22T00:00:00",
+        "Name": "Чай чёрный Earl Grey",
+        "Price": 220
+      },
+      {
+        "ManufactureDate": "2026-03-01T00:00:00",
+        "ShelfLifeDays": 365,
+        "ExpirationDate": "2027-03-01T00:00:00",
+        "Name": "Сахар тростниковый",
+        "Price": 180
+      },
+      {
+        "ManufactureDate": "2025-07-04T00:00:00",
+        "ShelfLifeDays": 90,
+        "ExpirationDate": "2025-10-02T00:00:00",
+        "Name": "Печенье к чаю",
+        "Price": 95
+      }
+    ],
+    "Name": "Чайный набор",
+    "Price": 650.0
+  },
+  {
+    "$type": "kit",
+    "Products": [
+      {
+        "ManufactureDate": "2026-04-10T00:00:00",
+        "ShelfLifeDays": 730,
+        "ExpirationDate": "2028-04-09T00:00:00",
+        "Name": "Перец чёрный молотый",
+        "Price": 85
+      },
+      {
+        "ManufactureDate": "2026-04-20T00:00:00",
+        "ShelfLifeDays": 540,
+        "ExpirationDate": "2027-10-12T00:00:00",
+        "Name": "Паприка сладкая",
+        "Price": 75
+      },
+      {
+        "ManufactureDate": "2026-04-25T00:00:00",
+        "ShelfLifeDays": 365,
+        "ExpirationDate": "2027-04-25T00:00:00",
+        "Name": "Куркума",
+        "Price": 90
+      }
+    ],
+    "Name": "Набор специй",
+    "Price": 420.0
+  }
+]
